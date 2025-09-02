@@ -1,0 +1,33 @@
+<svg width="200" height="60" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4f46e5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7c3aed;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background rounded rectangle -->
+  <rect width="200" height="60" rx="8" fill="url(#gradient1)"/>
+  
+  <!-- Document icon -->
+  <g transform="translate(15, 15)">
+    <!-- First document -->
+    <rect x="0" y="5" width="12" height="15" fill="white" opacity="0.9" rx="1"/>
+    <rect x="2" y="7" width="8" height="1" fill="url(#gradient1)" opacity="0.7"/>
+    <rect x="2" y="9" width="6" height="1" fill="url(#gradient1)" opacity="0.7"/>
+    <rect x="2" y="11" width="8" height="1" fill="url(#gradient1)" opacity="0.7"/>
+    
+    <!-- Arrow -->
+    <path d="M16 12 L20 12 M18 10 L20 12 L18 14" stroke="white" stroke-width="2" fill="none" opacity="0.9"/>
+    
+    <!-- Second document -->
+    <rect x="24" y="5" width="12" height="15" fill="white" opacity="0.9" rx="1"/>
+    <rect x="26" y="7" width="8" height="1" fill="url(#gradient1)" opacity="0.7"/>
+    <rect x="26" y="9" width="6" height="1" fill="url(#gradient1)" opacity="0.7"/>
+    <rect x="26" y="11" width="8" height="1" fill="url(#gradient1)" opacity="0.7"/>
+  </g>
+  
+  <!-- Text -->
+  <text x="65" y="25" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white">Document</text>
+  <text x="65" y="40" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white">Converter Pro</text>
+</svg>
